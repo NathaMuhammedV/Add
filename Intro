@@ -1,0 +1,5 @@
+configuration
+email,name
+
+git config --global user.name "Name"
+git config --global user.email "you@example.com"
